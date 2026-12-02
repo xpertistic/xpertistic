@@ -3,8 +3,7 @@
 <h3 align="center">Developing is fun...</h3>
 
 # 💫 About Me:
-About to be AI Engineer and Automation Expert. <br>Student of AI.<br>Student at day, Developer at night.
-
+### About to be AI Engineer and Automation Expert. <br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/junaid.xzo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/junaid-raza-69657238b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:junnyraza461@gmail.com) 
